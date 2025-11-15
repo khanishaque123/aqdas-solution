@@ -4,12 +4,11 @@
   overflow-x: hidden;
 }
 
-/* 🌠 Hero Section */
+/* Hero Section */
 .about-hero {
-  height: 80vh;
+  height: 85vh;
   background-size: cover;
   background-position: center;
-  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -17,7 +16,7 @@
 }
 
 .overlay {
-  background: rgba(0, 0, 0, 0.6);
+  background: rgba(0, 0, 0, 0.65);
   padding: 60px;
   border-radius: 16px;
   text-align: center;
@@ -40,7 +39,7 @@
   margin: 0 auto;
 }
 
-/* 🏢 Overview */
+/* Overview */
 .about-overview {
   text-align: center;
   padding: 80px 20px;
@@ -50,11 +49,11 @@
 
 .about-overview h2 {
   color: #00d084;
-  font-size: 2.2rem;
+  font-size: 2.3rem;
   margin-bottom: 20px;
 }
 
-/* 📊 Stats */
+/* Stats */
 .about-stats {
   display: flex;
   flex-wrap: wrap;
@@ -89,7 +88,7 @@
   color: #ddd;
 }
 
-/* 🚀 Mission & Vision */
+/* Mission & Vision */
 .mission-vision {
   display: flex;
   flex-wrap: wrap;
@@ -131,7 +130,7 @@
   margin-top: 10px;
 }
 
-/* 💎 Core Values */
+/* Core Values */
 .core-values {
   text-align: center;
   padding: 90px 20px;
@@ -140,8 +139,10 @@
 
 .core-values h2 {
   color: #0a0a23;
-  font-size: 2.4rem;
+  font-size: 2.5rem;
   margin-bottom: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .values-grid {
@@ -153,7 +154,7 @@
 .value-card {
   border-radius: 15px;
   padding: 25px;
-  height: 220px;
+  height: 230px;
   position: relative;
   overflow: hidden;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
@@ -184,7 +185,7 @@
   line-height: 1.5;
 }
 
-/* 👨‍💼 Team */
+/* Team Section */
 .team-section {
   text-align: center;
   padding: 80px 20px;
@@ -230,7 +231,7 @@
   font-size: 1.2rem;
 }
 
-/* 🌈 CTA */
+/* CTA */
 .about-cta {
   text-align: center;
   background: linear-gradient(135deg, #00d084, #0072ff);
@@ -249,7 +250,7 @@
   margin: auto;
 }
 
-/* 📱 Responsive */
+/* Responsive */
 @media (max-width: 768px) {
   .about-hero h1 {
     font-size: 2.2rem;
