@@ -53,18 +53,19 @@ const Products = () => {
 
   return (
     <div className="products-container">
-      {/* 🔹 Hero Section */}
+      {/* Hero Section */}
       <section className="products-hero">
         <div className="overlay">
           <h1>Our Innovative Products</h1>
           <p>
-            Experience the next generation of digital innovation — powerful software and
-            cloud solutions designed to elevate, automate, and accelerate your business.
+            Experience the next generation of digital innovation — powerful
+            software and cloud solutions designed to elevate, automate, and
+            accelerate your business.
           </p>
         </div>
       </section>
 
-      {/* 🔹 Product Grid */}
+      {/* Product Grid */}
       <section className="products-grid">
         {products.map((p, i) => (
           <div
@@ -81,12 +82,13 @@ const Products = () => {
         ))}
       </section>
 
-      {/* 🔹 CTA Section */}
+      {/* CTA Section */}
       <section className="products-cta">
         <h2>Want Something Custom?</h2>
         <p>
-          Our expert team builds digital products tailored to your goals — from ERP systems
-          to AI-powered platforms. Let’s bring your vision to life!
+          Our expert team builds digital products tailored to your goals —
+          from ERP systems to AI-powered platforms. Let’s bring your vision to
+          life!
         </p>
         <button className="cta-btn">Request a Demo</button>
       </section>

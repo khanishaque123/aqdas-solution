@@ -94,7 +94,7 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <p>
-          © 2025 Aqdas Solution Pvt. Ltd. | Designed by <strong>Aqdas Team</strong>
+          © 2025 Aqdas Solution Pvt. Ltd. | Designed by <strong>ishaque khan </strong>
         </p>
       </div>
     </footer>
